@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="main.js"></script>
+    <title>Lefa's Projects</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="md:pt-24 pt-10 pb-24">
+    <header>
+        <div class="flex flex-row justify-between items-center bg-white/10 backdrop-blur-lg border border-white/20 shadow-lg min-h-14 p-2 mx-auto text-black fixed top-0 left-0 w-full z-50">
+            <div class="flex justify-start md:w-1/4">
+                <h2 class="md:text-2xl font-bold pl-1 md:pl-4">Lefa Sekgobela</h2>
+            </div>
+            <div class="hidden lg:flex justify-center items-center w-1/2 max-w-1/3">
+                <a class=" max-w-1/2 rounded-2xl" id="spotify-widget" target="_blank">
+                    <div class="flex flex-row transition-all duration-200 hover:-translate-y-0.5 hover:scale-105 flex-nowrap justify-center items-center  p-2 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black whitespace-nowrap">
+                        <div class="flex items-center max-w-full whitespace-nowrap">
+                            <div class="flex justify-center items-center">
+                                <img id="album-art" class="w-12 h-12 rounded-lg flex-shrink-0" src="" alt="Album Art"/>
+                            </div>
+                            <div class="flex w-1/6 justify-center items-center overflow-hidden">
+                                <img class="spotify-live" title="Now Playing" src="images/spotify-logo.png" />
+                            </div>
+                            <div class="flex flex-col w-full overflow-hidden">
+                                <marquee id="song-title" scrollamount="2" class="font-bold">.</marquee>
+                                <p id="artist-name" class="font-bold text-xs"></p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="flex md:w-1/4 justify-end">
+                <nav class="flex flex-scale-1 gap-3 md:gap-4 pr-1 md:pr-5 text-sm font-bold md:text-lg ">
+                    <a href="index.html"><button>Home</button></a>
+                    <button class="underline decoration-pink-500 decoration-wavy">Projects</button>
+                    <a href="contact.html"><button>Contact</button></a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+        <div class="w-8/9 max-w-7xl mx-auto mt-10 p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+            <h2 class="font-extrabold text-3xl pb-4 pt-2 text-pink-500">My personal build history.</h2>
+            <h4 class="font-bold text-xs">(From most recent to oldest)</h4>
+
+            <div class="flex flex-col xl:flex-row flex-wrap mt-8 p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+                <div class="hidden xl:flex flex-row gap-3 w-3/6 justify-start items-center mx-auto p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+                    <div class="flex justify-center items-center w-4/6">
+                        <a href="images/spana-customer-side.PNG" target="_blank">
+                            <img class="rounded-2xl cursor-pointer" src="images/spana-customer-side.PNG"/>
+                        </a>
+                    </div>
+                    <div class="flex flex-col justify-center items-center w-2/6 gap-2">
+                        <a href="images/spana-business-side-1.PNG" target="_blank">
+                            <img class="rounded-2xl cursor-pointer" src="images/spana-business-side-1.PNG"/>
+                        </a>
+                        <a href="images/spana-business-side-2.PNG" target="_blank">
+                            <img class="rounded-2xl cursor-pointer" src="images/spana-business-side-2.PNG"/>
+                        </a>
+                        <a href="images/spana-beta-customer.PNG" target="_blank">
+                            <img class="rounded-2xl cursor-pointer" src="images/spana-beta-customer.PNG">
+                        </a>
+                    </div>
+                </div>
+                <div class="p-6 xl:w-3/6">
+                    <div class="h-3/6">
+                        <h3 class="font-bold text-2xl pb-4 underline text-pink-400">
+                            Spana. (Business Open BETA Release)
+                        </h3>
+                        <p class="md:text-justify font-bold leading-relaxed">
+                        Spana is a marketplace platform that connects customers with trusted local service providers. 
+                        Businesses can create professional profiles showcasing their services, pricing, and past work, making it easier for customers to discover and contact the right provider.
+                        This project was built to challenge how well I am able to work with AI tools such as Google Antigravity.
+                        </p>
+                    </div>
+                    <div class="hidden xl:flex justify-center items-center  gap-3 w-full mx-auto p-4 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg">
+                                <img class="w-1/7" title="Google Antigravity" src="images/Google_Antigravity_icon.jpg"/>
+                                <img class="w-1/7" title="Flutter" src="images/flutter-logo-png_seeklogo-354671.png"/>
+                                <img class="w-1/7" title="Supabase" src="images/supabase.png"/>
+                                <img class="w-1/7" title="Vercel" src="images/favicon.ico"/>
+                    </div>
+                    <div class="hidden xl:flex justify-center items-center h-2/6">
+                        <a class="flex justify-center items-center h-1/2 w-5/6 gap-6 transition-all duration-200 hover:-translate-y-1 hover:scale-105 bg-pink-500 rounded-2xl border border-white/30 shadow-lg" href="https://spana-marketplace.vercel.app/" target="_blank">
+                            <img class="w-10" title="Vercel" src="images/favicon.ico"/>
+                            <p class="text-white text-xl">View Live Website</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="xl:hidden flex flex-col justify-center items-center">
+                    <div class="flex justify-center items-center  gap-3 w-full mx-auto p-4 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg">
+                                <img class="w-1/7" title="Google Antigravity" src="images/Google_Antigravity_icon.jpg"/>
+                                <img class="w-1/7" title="Flutter" src="images/flutter-logo-png_seeklogo-354671.png"/>
+                                <img class="w-1/7" title="Supabase" src="images/supabase.png"/>
+                                <img class="w-1/7" title="Vercel" src="images/favicon.ico"/>
+                    </div>
+                    <div class="flex justify-center items-center w-5/6 h-3/6 m-6">
+                        <a class="flex flex-row justify-center items-center h-1/2 w-5/6 m-1 xl:gap-6 transition-all duration-200 hover:-translate-y-1 hover:scale-105 bg-pink-500 rounded-2xl border border-white/30 shadow-lg" href="https://spana-marketplace.vercel.app/" target="_blank">
+                            <img class="w-10 m-3 xl:m-6" title="Vercel" src="images/favicon.ico"/>
+                            <p class="text-white xl:text-xl">View Live Website</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-row flex-wrap h-auto mt-8 p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+                <div class="hidden xl:flex flex-row gap-3 w-3/6 justify-start items-center mx-auto p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+                    <div class="flex justify-center items-center h-auto">
+                        <a href="images/co-foundr.PNG" target="_blank">
+                            <img class="rounded-2xl cursor-pointer" src="images/co-foundr.PNG"/>
+                        </a>
+                    </div>
+                </div>
+                <div class="p-6 xl:w-3/6">
+                    <div class="h-auto">
+                        <h3 class="font-bold text-2xl pb-4 underline text-pink-400">
+                            Co-Foundr
+                        </h3>
+                        <p class="md:text-justify font-bold leading-relaxed">
+                        Co-Foundr is an AI-powered business brainstorming workspace designed to help turn ideas into real products. Instead of simply answering questions, Co-Foundr acts like a collaborative co-founder helping you refine concepts, identify problems worth solving, define your target audience, plan an MVP, and organize your thoughts in one place.
+                        With an integrated AI chat, visual whiteboard (Imported Excalidraw), notebook, and live project overview, Co-Foundr keeps your brainstorming, planning, and decision-making together so you can move from a rough idea to a structured business plan faster and with greater clarity.
+                        </p>
+                    </div>
+                    <div class="flex justify-center items-center gap-3 w-full mt-6 p-4 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg">
+                                <img class="w-1/7" title="Next.js" src="images/nextjs.png"/>
+                                <img class="w-1/7" title="Excalidraw" src="images/excalidraw-logo-png_seeklogo-548100.png"/>
+                                <img class="w-1/7" title="Javascript" src="images/Unofficial_JavaScript_logo_2.svg.png"/>
+                                <img class="w-1/7" title="LM Studio" src="images/lmstudio.jpg"/>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col xl:flex-row flex-wrap mt-8 p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+                <div class="hidden xl:flex flex-row gap-3 w-3/6 justify-start items-center mx-auto p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+                    <div class="flex justify-center items-center h-auto">
+                        <a href="images/Grade-Calculator.PNG" target="_blank">
+                            <img class="rounded-2xl cursor-pointer" src="images/Grade-Calculator.PNG"/>
+                        </a>
+                    </div>
+                </div>
+                <div class="p-6 xl:w-3/6">
+                    <div class="h-3/6">
+                        <h3 class="font-bold text-2xl pb-4 underline text-pink-400">
+                            South African Grade Calculator
+                        </h3>
+                        <p class="md:text-justify font-bold leading-relaxed">
+                        A web-based grade calculator built to teach myself HTML, CSS, and JavaScript. 
+                        Users can enter subject marks and instantly calculate averages and required scores while receiving immediate feedback.
+                        </p>
+                    </div>
+                    <div class="hidden xl:flex justify-center items-center gap-3 w-full mx-auto p-4 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg">
+                        <img class="w-1/7" title="HTML" src="images/HTML5_logo_and_wordmark.svg.png"/>
+                        <img class="w-1/7" title="CSS" src="images/css3-logo-png_seeklogo-186678.png"/>
+                        <img class="w-1/7" title="Javascript" src="images/Unofficial_JavaScript_logo_2.svg.png"/>
+                        <img class="w-1/7" title="Vercel" src="images/favicon.ico"/>
+                    </div>
+                    <div class="hidden xl:flex justify-center items-center h-2/6">
+                        <a class="flex justify-center items-center h-1/2 w-5/6 gap-6 transition-all duration-200 hover:-translate-y-1 hover:scale-105 bg-pink-500 rounded-2xl border border-white/30 shadow-lg" href="https://south-african-grade-calculator-v1.vercel.app/" target="_blank">
+                            <img class="w-10" title="Vercel" src="images/favicon.ico"/>
+                            <p class="text-white text-xl">View Live Website</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="xl:hidden flex flex-col justify-center items-center">
+                    <div class="flex justify-center items-center gap-3 w-full mx-auto p-4 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg">
+                        <img class="w-1/7" title="HTML" src="images/HTML5_logo_and_wordmark.svg.png"/>
+                        <img class="w-1/7" title="CSS" src="images/css3-logo-png_seeklogo-186678.png"/>
+                        <img class="w-1/7" title="Javascript" src="images/Unofficial_JavaScript_logo_2.svg.png"/>
+                        <img class="w-1/7" title="Vercel" src="images/favicon.ico"/>
+                    </div>
+                    <div class="flex justify-center items-center w-5/6 h-3/6 m-6">
+                        <a class="flex flex-row justify-center items-center h-1/2 w-5/6 m-1 xl:gap-6 transition-all duration-200 hover:-translate-y-1 hover:scale-105 bg-pink-500 rounded-2xl border border-white/30 shadow-lg" href="https://south-african-grade-calculator-v1.vercel.app/" target="_blank">
+                            <img class="w-10 m-3 xl:m-6" title="Vercel" src="images/favicon.ico"/>
+                            <p class="text-white xl:text-xl">View Live Website</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="flex flex-col xl:flex-row flex-wrap mt-8 p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+                <div class="hidden xl:flex flex-row gap-3 w-3/6 justify-start items-center mx-auto p-6 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+                    <div class="flex flex-wrap justify-center items-center gap-2 h-auto">
+                        <a href="images/Pymage1.PNG" target="_blank">
+                            <img class="rounded-2xl cursor-pointer" src="images/Pymage1.PNG"/>
+                        </a>
+                        <a class="flex justify-center" href="images/Pymage2.PNG" target="_blank">
+                            <img class="rounded-2xl cursor-pointer w-1/2" src="images/Pymage2.PNG"/>
+                        </a>
+                    </div>
+                </div>
+                <div class="p-6 xl:w-3/6">
+                    <div class="h-3/6">
+                        <h3 class="font-bold text-2xl pb-4 underline text-pink-400">
+                            PyMage (v1.1)
+                        </h3>
+                        <p class="md:text-justify font-bold leading-relaxed">
+                        My first complete Python project. A terminal-based PvE wizard battle game built from scratch. 
+                        Players battle an AI opponent using randomly assigned magical abilities, making every match unique.
+                        </p>
+                    </div>
+                    <div class="hidden xl:flex justify-center items-center gap-3 w-full mx-auto p-4 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg">
+                        <img class="w-1/7" title="Python" src="images/python_logo_icon_168886.png"/>
+                    </div>
+                    <div class="hidden xl:flex justify-center items-center h-2/6">
+                        <a class="flex justify-center items-center h-1/2 w-5/6 gap-6 transition-all duration-200 hover:-translate-y-1 hover:scale-105 bg-pink-500 rounded-2xl border border-white/30 shadow-lg" href="https://pymage-v11-live-production.up.railway.app/" target="_blank">
+                            <img class="w-10" title="Railway" src="images/railway.svg"/>
+                            <p class="text-white text-xl">Play the game here!</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="xl:hidden flex flex-col justify-center items-center">
+                    <div class="flex justify-center items-center gap-3 w-full mx-auto p-4 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg">
+                        <img class="w-1/7" title="Python" src="images/python_logo_icon_168886.png"/>
+                    </div>
+                    <div class="flex justify-center items-center w-5/6 h-3/6 m-6">
+                        <a class="flex flex-row justify-center items-center h-1/2 w-5/6 m-1 xl:gap-6 transition-all duration-200 hover:-translate-y-1 hover:scale-105 bg-pink-500 rounded-2xl border border-white/30 shadow-lg" href="https://pymage-v11-live-production.up.railway.app/" target="_blank">
+                            <img class="w-10 m-3 xl:m-6" title="Railway" src="images/railway.svg"/>
+                            <p class="text-white xl:text-xl">Play the game here!</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="lg:hidden flex fixed bottom-4 justify-center items-center z-50">
+        <a class="flex justify-center items-center  max-w-1/2 rounded-2xl" id="spotify-widget-2" target="_blank">
+            <div class="flex flex-row transition-all duration-200 hover:-translate-y-0.5 hover:scale-105 flex-nowrap justify-center items-center  p-2 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black whitespace-nowrap">
+                <div class="flex items-center max-w-full whitespace-nowrap">
+                    <div class="flex justify-center items-center">
+                            <img id="album-art-2" class="w-12 h-12 rounded-lg flex-shrink-0" src="" alt="Album Art"/>
+                        </div>
+                        <div class="flex w-1/6 justify-center items-center overflow-hidden">
+                            <img class="spotify-live" title="Now Playing" src="images/spotify-logo.png" />
+                        </div>
+                        <div class="flex flex-col w-full overflow-hidden">
+                            <marquee id="song-title-2" scrollamount="2" class="font-bold">.</marquee>
+                            <p id="artist-name-2" class="font-bold text-xs"></p>
+                    </div>
+                </div>
+            </div>
+        </a>
+        </div>
+</body>
+</html>

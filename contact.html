@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lefa's Contacts</title>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="main.js"></script>
+</head>
+<body class="pt-24 pb-24">
+    <header>
+        <div class="flex flex-row justify-between items-center bg-white/10 backdrop-blur-lg border border-white/20 shadow-lg min-h-14 p-2  mx-auto text-black fixed top-0 left-0 w-full z-50">
+            <div class="flex justify-start md:w-1/4">
+                <h2 class="md:text-2xl font-bold pl-1 md:pl-4">Lefa Sekgobela</h2>
+            </div>
+            <div class="hidden lg:flex justify-center items-center w-1/2 max-w-1/3">
+                <a class=" max-w-1/2 rounded-2xl" id="spotify-widget" target="_blank">
+                    <div class="flex flex-row transition-all duration-200 hover:-translate-y-0.5 hover:scale-105 flex-nowrap justify-center items-center  p-2 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black whitespace-nowrap">
+                        <div class="flex items-center max-w-full whitespace-nowrap">
+                            <div class="flex justify-center items-center">
+                                <img id="album-art" class="w-12 h-12 rounded-lg flex-shrink-0" src="" alt="Album Art"/>
+                            </div>
+                            <div class="flex w-1/6 justify-center items-center overflow-hidden">
+                                <img class="spotify-live" title="Now Playing" src="images/spotify-logo.png" />
+                            </div>
+                            <div class="flex flex-col w-full overflow-hidden">
+                                <marquee id="song-title" scrollamount="2" class="font-bold">.</marquee>
+                                <p id="artist-name" class="font-bold text-xs"></p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="flex md:w-1/4 justify-end">
+                <nav class="flex flex-scale-1 gap-3 md:gap-4 pr-1 md:pr-5 text-sm font-bold md:text-lg ">
+                    <a href="index.html"><button>Home</button></a>
+                    <a href="projects.html"><button>Projects</button></a>
+                    <button class="underline decoration-pink-500 decoration-wavy">Contact</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+        <div class="w-8/9 max-w-7xl mx-auto mt-10 p-10 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black">
+            <h2 class="font-extrabold text-3xl pb-4 text-center">Let's get in touch.</h2>
+            <p class="text-center font-bold leading-relaxed text-center">
+            Email: <a class="text-blue-600 break-all" href="mailto:lefasekgobela@gmail.com">lefasekgobela@gmail.com</a>
+            </p>
+            <p class="text-center font-bold leading-relaxed text-center">
+            Contact me <a class="text-blue-700" target="_blank" title="Email Link"  href="https://mail.google.com/">Here</a>
+            </p>
+        </div>
+        <div class="lg:hidden flex fixed bottom-4 justify-center items-center z-50">
+        <a class="flex justify-center items-center  max-w-1/2 rounded-2xl" id="spotify-widget-2" target="_blank">
+            <div class="flex flex-row transition-all duration-200 hover:-translate-y-0.5 hover:scale-105 flex-nowrap justify-center items-center  p-2 bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 shadow-lg text-black whitespace-nowrap">
+                <div class="flex items-center max-w-full whitespace-nowrap">
+                    <div class="flex justify-center items-center">
+                            <img id="album-art-2" class="w-12 h-12 rounded-lg flex-shrink-0" src="" alt="Album Art"/>
+                        </div>
+                        <div class="flex w-1/6 justify-center items-center overflow-hidden">
+                            <img class="spotify-live" title="Now Playing" src="images/spotify-logo.png" />
+                        </div>
+                        <div class="flex flex-col w-full overflow-hidden">
+                            <marquee id="song-title-2" scrollamount="2" class="font-bold">.</marquee>
+                            <p id="artist-name-2" class="font-bold text-xs"></p>
+                    </div>
+                </div>
+            </div>
+        </a>
+        </div>
+</body>
+</html>
